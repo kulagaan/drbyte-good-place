@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="ru">
 <head>
@@ -7,65 +8,162 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Days+One&display=swap" rel="stylesheet">
+
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden}
-.good-place{position:relative;width:100%;height:100%;display:grid;place-items:center;overflow:hidden;contain:layout paint;isolation:isolate}
-.good-place svg{display:block;width:100%;height:100%;max-width:100%;max-height:100%;overflow:hidden}
-.ring{transform-box:view-box;transform-origin:50% 50%;animation-duration:25s;animation-timing-function:linear;animation-iteration-count:infinite;will-change:transform}
-.ring.filled{animation-name:spin-cw}
-.ring.outline{animation-name:spin-ccw}
-.ring-text{font-family:'Days One',sans-serif;font-weight:400;letter-spacing:var(--common-tracking,0px);dominant-baseline:middle}
-.filled .ring-text{fill:#5B3196;stroke:none}
-.outline .ring-text{fill:none;stroke:#5B3196;stroke-width:1.15px;stroke-linejoin:round;paint-order:stroke}
-@keyframes spin-cw{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
-@keyframes spin-ccw{from{transform:rotate(0deg)}to{transform:rotate(-360deg)}}
-@media(prefers-reduced-motion:reduce){.ring{animation:none!important}}
+
+html,body{
+  margin:0;
+  width:100%;
+  height:100%;
+  background:transparent;
+  overflow:hidden;
+}
+
+.good-place{
+  position:relative;
+  width:100%;
+  height:100%;
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  contain:layout paint;
+  isolation:isolate;
+}
+
+.good-place svg{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:100%;
+  max-height:100%;
+  overflow:hidden;
+}
+
+.ring{
+  transform-box:view-box;
+  transform-origin:50% 50%;
+  animation-duration:25s;
+  animation-timing-function:linear;
+  animation-iteration-count:infinite;
+  will-change:transform;
+}
+
+.ring.filled{
+  animation-name:spin-cw;
+}
+
+.ring.outline{
+  animation-name:spin-ccw;
+}
+
+.ring-text{
+  font-family:'Days One',sans-serif;
+  font-weight:400;
+  dominant-baseline:middle;
+  letter-spacing:0;
+}
+
+.filled .ring-text{
+  fill:#5B3196;
+  stroke:none;
+}
+
+.outline .ring-text{
+  fill:none;
+  stroke:#5B3196;
+  stroke-width:1.15px;
+  stroke-linejoin:round;
+  paint-order:stroke;
+}
+
+@keyframes spin-cw{
+  from{transform:rotate(0deg)}
+  to{transform:rotate(360deg)}
+}
+
+@keyframes spin-ccw{
+  from{transform:rotate(0deg)}
+  to{transform:rotate(-360deg)}
+}
+
+@media(prefers-reduced-motion:reduce){
+  .ring{animation:none!important}
+}
 </style>
 </head>
+
 <body>
+
 <div class="good-place">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 986 986" role="img" aria-label="Хорошее место">
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 986 986"
+     role="img"
+     aria-label="Хорошее место">
+
 <defs>
-  <!-- Равномерный шаг радиусов: расстояние между соседними кольцами
-       пропорционально среднему размеру шрифта этих двух колец. -->
-  <path id="circle-1" d="M 493 71.882 A 421.118 421.118 0 1 1 493 914.118 A 421.118 421.118 0 1 1 493 71.882"/>
-  <path id="circle-2" d="M 493 126.521 A 366.479 366.479 0 1 1 493 859.479 A 366.479 366.479 0 1 1 493 126.521"/>
-  <path id="circle-3" d="M 493 173.835 A 319.165 319.165 0 1 1 493 812.165 A 319.165 319.165 0 1 1 493 173.835"/>
-  <path id="circle-4" d="M 493 214.585 A 278.415 278.415 0 1 1 493 771.415 A 278.415 278.415 0 1 1 493 214.585"/>
-  <path id="circle-5" d="M 493 249.677 A 243.323 243.323 0 1 1 493 736.323 A 243.323 243.323 0 1 1 493 249.677"/>
-  <path id="circle-6" d="M 493 279.752 A 213.248 213.248 0 1 1 493 706.248 A 213.248 213.248 0 1 1 493 279.752"/>
-  <path id="circle-7" d="M 493 305.270 A 187.730 187.730 0 1 1 493 680.730 A 187.730 187.730 0 1 1 493 305.270"/>
+  <path id="circle-1" d="M 493 92.5 A 400.5 400.5 0 1 1 493 893.5 A 400.5 400.5 0 1 1 493 92.5"/>
+  <path id="circle-2" d="M 493 144.565 A 348.435 348.435 0 1 1 493 841.435 A 348.435 348.435 0 1 1 493 144.565"/>
+  <path id="circle-3" d="M 493 192.895 A 300.105 300.105 0 1 1 493 793.105 A 300.105 300.105 0 1 1 493 192.895"/>
+  <path id="circle-4" d="M 493 234.545 A 258.455 258.455 0 1 1 493 751.455 A 258.455 258.455 0 1 1 493 234.545"/>
+  <path id="circle-5" d="M 493 270.44 A 222.56 222.56 0 1 1 493 715.56 A 222.56 222.56 0 1 1 493 270.44"/>
+  <path id="circle-6" d="M 493 303.285 A 189.715 189.715 0 1 1 493 682.715 A 189.715 189.715 0 1 1 493 303.285"/>
+  <path id="circle-7" d="M 493 332.935 A 160.065 160.065 0 1 1 493 653.065 A 160.065 160.065 0 1 1 493 332.935"/>
 </defs>
+
 <g opacity="0.7">
-  <g class="ring filled" data-ring="1" data-size="30"><text class="ring-text" text-anchor="start"></text></g>
-  <g class="ring outline" data-ring="2" data-size="26.1"><text class="ring-text" text-anchor="start"></text></g>
-  <g class="ring filled" data-ring="3" data-size="22.48"><text class="ring-text" text-anchor="start"></text></g>
-  <g class="ring outline" data-ring="4" data-size="19.36"><text class="ring-text" text-anchor="start"></text></g>
-  <g class="ring filled" data-ring="5" data-size="16.67"><text class="ring-text" text-anchor="start"></text></g>
-  <g class="ring outline" data-ring="6" data-size="14.21"><text class="ring-text" text-anchor="start"></text></g>
-  <g class="ring filled" data-ring="7" data-size="11.99"><text class="ring-text" text-anchor="start"></text></g>
+
+  <g class="ring filled" data-ring="1" data-size="30">
+    <text class="ring-text" text-anchor="start"></text>
+  </g>
+
+  <g class="ring outline" data-ring="2" data-size="26.1">
+    <text class="ring-text" text-anchor="start"></text>
+  </g>
+
+  <g class="ring filled" data-ring="3" data-size="22.48">
+    <text class="ring-text" text-anchor="start"></text>
+  </g>
+
+  <g class="ring outline" data-ring="4" data-size="19.36">
+    <text class="ring-text" text-anchor="start"></text>
+  </g>
+
+  <g class="ring filled" data-ring="5" data-size="16.67">
+    <text class="ring-text" text-anchor="start"></text>
+  </g>
+
+  <g class="ring outline" data-ring="6" data-size="14.21">
+    <text class="ring-text" text-anchor="start"></text>
+  </g>
+
+  <g class="ring filled" data-ring="7" data-size="11.99">
+    <text class="ring-text" text-anchor="start"></text>
+  </g>
+
 </g>
 </svg>
 </div>
 
 <script>
-(async function() {
-  const root = document.querySelector('.good-place');
-  if (!root) return;
+(async function(){
 
-  if (document.fonts) {
-    try {
-      for (const size of [30, 26.1, 22.48, 19.36, 16.67, 14.21, 11.99]) {
+  const root = document.querySelector('.good-place');
+  if(!root) return;
+
+  const sizes = [30,26.1,22.48,19.36,16.67,14.21,11.99];
+
+  if(document.fonts){
+    try{
+      for(const size of sizes){
         await document.fonts.load(`${size}px "Days One"`);
       }
       await document.fonts.ready;
-    } catch(e) {}
+    }catch(e){}
   }
 
   const svg = root.querySelector('svg');
   const NS = 'http://www.w3.org/2000/svg';
-  const ctx = document.createElement('canvas').getContext('2d');
 
   const phrases = [
     'ХОРОШЕЕ МЕСТО 2023',
@@ -75,145 +173,42 @@ html,body{margin:0;width:100%;height:100%;background:transparent;overflow:hidden
 
   const REPEAT_COUNT = 2;
 
-  const rings = [...root.querySelectorAll('.ring')].map(ring => {
+  const sequence = phrases.join('  ');
+  const fullText = Array(REPEAT_COUNT)
+    .fill(sequence)
+    .join('  ');
+
+  const rings = [...root.querySelectorAll('.ring')];
+
+  rings.forEach(ring => {
+
     const id = ring.dataset.ring;
     const size = Number(ring.dataset.size);
+
     const path = svg.querySelector('#circle-' + id);
+    const text = ring.querySelector('text');
 
-    const radius = Number(
-      path.getAttribute('d').match(/A ([\d.]+)/)[1]
-    );
+    const circumference = path.getTotalLength();
 
-    ctx.font = `${size}px "Days One"`;
+    text.setAttribute('font-size',size);
 
-    const phraseWidths = phrases.map(
-      phrase => ctx.measureText(phrase).width
-    );
+    const textPath = document.createElementNS(NS,'textPath');
 
-    const phraseChars = phrases.map(
-      phrase => phrase.length
-    );
+    textPath.setAttribute('href','#circle-' + id);
+    textPath.setAttribute('startOffset','0');
 
-    const separatorWidth = ctx.measureText('  ').width;
+    // Растягиваем текст ровно на один полный оборот.
+    // Внутри него находятся две полные последовательности.
+    textPath.setAttribute('textLength',circumference);
+    textPath.setAttribute('lengthAdjust','spacing');
 
-    return {
-      ring,
-      id,
-      size,
-      circumference: 2 * Math.PI * radius,
-      phraseWidths,
-      phraseChars,
-      separatorWidth
-    };
-  });
-
-  /*
-    Две полные последовательности на каждом кольце.
-    Подбирается один общий letter-spacing.
-  */
-
-  let best = {
-    score: Infinity,
-    tracking: 0
-  };
-
-  for (
-    let tracking = -2;
-    tracking <= 3;
-    tracking += 0.002
-  ) {
-    let score = 0;
-    let gaps = [];
-    let valid = true;
-
-    for (const x of rings) {
-      const phraseWidth = x.phraseWidths.reduce(
-        (sum, width) => sum + width,
-        0
-      );
-
-      const phraseChars = x.phraseChars.reduce(
-        (sum, count) => sum + count,
-        0
-      );
-
-      // Четыре пробела внутри двух троек:
-      // два между годами в каждой тройке
-      // и два между соседними тройками.
-      const separatorWidth = x.separatorWidth * 4;
-      const totalChars = phraseChars + 8;
-
-      const sequenceWidth =
-        phraseWidth +
-        separatorWidth +
-        tracking * (totalChars - 1);
-
-      const gap =
-        x.circumference / REPEAT_COUNT - sequenceWidth;
-
-      if (gap < 0 || gap > 40) {
-        valid = false;
-        break;
-      }
-
-      gaps.push(gap);
-    }
-
-    if (!valid) continue;
-
-    const averageGap = gaps.reduce(
-      (sum, gap) => sum + gap,
-      0
-    ) / gaps.length;
-
-    for (const gap of gaps) {
-      score += Math.pow(gap - averageGap, 2);
-    }
-
-    score += Math.pow(averageGap - 8, 2) * 0.08;
-
-    if (score < best.score) {
-      best = {
-        score,
-        tracking
-      };
-    }
-  }
-
-  root.style.setProperty(
-    '--common-tracking',
-    best.tracking.toFixed(3) + 'px'
-  );
-
-  // Создаем одинаковую последовательность на каждом кольце.
-  rings.forEach(x => {
-    const text = x.ring.querySelector('text');
-
-    text.setAttribute('font-size', x.size);
-
-    const textPath = document.createElementNS(
-      NS,
-      'textPath'
-    );
-
-    textPath.setAttribute(
-      'href',
-      '#circle-' + x.id
-    );
-
-    textPath.setAttribute('startOffset', '0');
-
-    const sequence = phrases.join('  ');
-
-    textPath.textContent = Array(REPEAT_COUNT)
-      .fill(sequence)
-      .join('  ');
+    textPath.textContent = fullText;
 
     text.replaceChildren(textPath);
+
   });
 
-  console.log('Повторений последовательности:', REPEAT_COUNT);
-  console.log('Общий letter-spacing:', best.tracking);
+  console.log('Готово: 2 последовательности на каждом кольце');
 
 })();
 </script>
